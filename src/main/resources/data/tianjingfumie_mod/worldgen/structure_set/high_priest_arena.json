@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tianjingfumie_mod:high_priest_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 154031487,
+    "spacing": 96,
+    "separation": 40,
+    "type": "minecraft:random_spread"
+  }
+}

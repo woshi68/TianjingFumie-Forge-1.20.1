@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:enter_heaven",
+  "criteria": {
+    "kill_god_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.kill_god.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:command_block"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.kill_god.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_god_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

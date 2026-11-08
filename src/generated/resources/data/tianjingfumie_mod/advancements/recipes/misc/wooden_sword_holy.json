@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_holy_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_planks"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tianjingfumie_mod:wooden_sword_holy"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_holy_planks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tianjingfumie_mod:wooden_sword_holy"
+    ]
+  },
+  "sends_telemetry_event": false
+}

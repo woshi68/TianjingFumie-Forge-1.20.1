@@ -1,0 +1,30 @@
+{
+  "parent": "tianjingfumie_mod:seal_1",
+  "criteria": {
+    "kill_dev": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.kill_devourer.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:holy_sword_evolved",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.kill_devourer.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_dev"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

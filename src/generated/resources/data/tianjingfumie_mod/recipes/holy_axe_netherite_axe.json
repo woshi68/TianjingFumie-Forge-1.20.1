@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "tianjingfumie_mod:heaven_realm_core"
+  },
+  "base": {
+    "item": "minecraft:netherite_axe"
+  },
+  "result": {
+    "item": "tianjingfumie_mod:holy_axe"
+  },
+  "template": {
+    "item": "tianjingfumie_mod:heaven_upgrade_smithing_template"
+  }
+}

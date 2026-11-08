@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:kill_messenger",
+  "criteria": {
+    "enter_heaven_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.enter_heaven.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:portal_base_on"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.enter_heaven.title"
+    }
+  },
+  "requirements": [
+    [
+      "enter_heaven_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

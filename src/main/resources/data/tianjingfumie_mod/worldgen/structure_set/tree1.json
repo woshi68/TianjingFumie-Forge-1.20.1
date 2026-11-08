@@ -1,0 +1,7 @@
+{
+  "structures": [
+    {"structure": "tianjingfumie_mod:tree1", "weight": 1},
+    {"structure": "tianjingfumie_mod:tree2", "weight": 1}
+  ],
+  "placement": {"salt": 564604127, "spacing": 64, "separation": 24, "type": "minecraft:random_spread"}
+}

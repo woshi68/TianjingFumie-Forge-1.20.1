@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    },
+    "2": {
+      "item": "tianjingfumie_mod:heaven_upgrade_smithing_template"
+    },
+    "3": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "111",
+    "121",
+    "131"
+  ],
+  "result": {
+    "count": 2,
+    "item": "tianjingfumie_mod:heaven_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

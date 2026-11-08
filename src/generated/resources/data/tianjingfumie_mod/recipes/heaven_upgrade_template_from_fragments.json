@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    },
+    "2": {
+      "item": "tianjingfumie_mod:heaven_realm_core"
+    },
+    "3": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "4": {
+      "item": "minecraft:glowstone"
+    },
+    "5": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "121",
+    "131",
+    "454"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:heaven_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

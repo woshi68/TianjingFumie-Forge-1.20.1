@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:forge_holy_sword_unevolved",
+  "criteria": {
+    "seal1_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.seal1.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:diamond_block"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.seal1.title"
+    }
+  },
+  "requirements": [
+    [
+      "seal1_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CAC",
+    "ABA",
+    "CAC"
+  ],
+  "key": {
+    "B": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment_block"
+    },
+    "A": {
+      "item": "minecraft:cooked_beef"
+    },
+    "C": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "item": "tianjingfumie_mod:sacred_feast",
+    "count": 1
+  }
+}

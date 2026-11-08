@@ -1,0 +1,14 @@
+{
+  "type":"multi_sprite",
+  "textures": [
+    "tianjingfumie_mod:pollution_soul_0",
+    "tianjingfumie_mod:pollution_soul_1",
+    "tianjingfumie_mod:pollution_soul_2",
+    "tianjingfumie_mod:pollution_soul_3"
+  ],
+  "lifetime": 40,
+  "scale": [0.22, 0.48],
+  "speed": 0.008,
+  "gravity": -0.012,
+  "frame_rate": 4
+}

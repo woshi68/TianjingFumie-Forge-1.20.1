@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tianjingfumie_mod:item/holy_imperial_golden_chestplate"
+  }
+}

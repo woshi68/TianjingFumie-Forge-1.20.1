@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "A": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    },
+    "B": {
+      "item": "tianjingfumie_mod:gold_plate"
+    }
+  },
+  "pattern": [
+    "A",
+    "B",
+    "#"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:holy_sword_unevolved"
+  },
+  "show_notification": true
+}

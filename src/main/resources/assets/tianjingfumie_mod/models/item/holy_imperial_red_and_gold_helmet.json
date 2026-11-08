@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "tianjingfumie_mod:item/holy_imperial_red_and_gold_helmet"
+  }
+}

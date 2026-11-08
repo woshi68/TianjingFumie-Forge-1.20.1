@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "activated=false": {
+      "model": "tianjingfumie_mod:block/heaven_altar"
+    },
+    "activated=true": {
+      "model": "tianjingfumie_mod:block/heaven_altar_active"
+    }
+  }
+}

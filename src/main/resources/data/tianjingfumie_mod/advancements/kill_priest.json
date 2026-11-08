@@ -1,0 +1,30 @@
+{
+  "parent": "tianjingfumie_mod:seal_2",
+  "criteria": {
+    "kill_priest_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.kill_priest.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:holy_sword_unevolved",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.kill_priest.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_priest_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

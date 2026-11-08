@@ -1,0 +1,5 @@
+{
+  "name": "tianjingfumie_mod:start_jiayiji2",
+  "fallback": "minecraft:empty",
+  "elements": [{"weight": 1, "element": {"location": "tianjingfumie_mod:jiayiji2", "processors": "minecraft:empty", "projection": "rigid", "element_type": "minecraft:single_pool_element"}}]
+}

@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:make_radiation_source",
+  "criteria": {
+    "altar_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.build_altar.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:heaven_altar"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.build_altar.title"
+    }
+  },
+  "requirements": [
+    [
+      "altar_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

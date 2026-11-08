@@ -1,0 +1,17 @@
+{
+  "type":"multi_sprite",
+  "textures": [
+    "tianjingfumie_mod:pollution_roar_burst_0",
+    "tianjingfumie_mod:pollution_roar_burst_1",
+    "tianjingfumie_mod:pollution_roar_burst_2",
+    "tianjingfumie_mod:pollution_roar_burst_3",
+    "tianjingfumie_mod:pollution_roar_burst_4",
+    "tianjingfumie_mod:pollution_roar_burst_5"
+  ],
+  "lifetime": 18,
+  "frame_rate": 12,
+  "scale": [1.9, 1.9],
+  "to_scale": [0.1, 0.1],
+  "speed": 0.15,
+  "gravity": 0
+}

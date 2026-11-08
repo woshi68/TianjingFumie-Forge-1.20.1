@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "tianjingfumie_mod:block/corrupt_holy_log_top",
+    "side": "tianjingfumie_mod:block/corrupt_holy_log"
+  }
+}

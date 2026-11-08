@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "pattern": [
+    "GG"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:gold_plate"
+  },
+  "show_notification": true
+}

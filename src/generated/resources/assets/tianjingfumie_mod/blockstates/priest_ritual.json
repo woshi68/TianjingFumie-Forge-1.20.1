@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "tianjingfumie_mod:block/priest_ritual"
+    },
+    "active=true": {
+      "model": "tianjingfumie_mod:block/priest_ritual_active"
+    }
+  }
+}

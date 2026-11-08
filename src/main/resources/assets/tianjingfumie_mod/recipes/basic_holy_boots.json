@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "item": "tianjingfumie_mod:gold_plate"
+    },
+    "H": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    }
+  },
+  "pattern": [
+    "H H",
+    "G G"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:basic_holy_boots"
+  },
+  "show_notification": true
+}

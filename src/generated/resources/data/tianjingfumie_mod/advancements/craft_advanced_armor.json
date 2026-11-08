@@ -1,0 +1,84 @@
+{
+  "parent": "tianjingfumie_mod:craft_primary_armor",
+  "criteria": {
+    "has_a_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:advanced_holy_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_a_chest": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:advanced_holy_chestplate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_a_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:advanced_holy_helmet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_a_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:advanced_holy_leggings"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.advanced_armor.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:advanced_holy_helmet",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.advanced_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_a_helmet"
+    ],
+    [
+      "has_a_chest"
+    ],
+    [
+      "has_a_leggings"
+    ],
+    [
+      "has_a_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

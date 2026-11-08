@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "tianjingfumie_mod:item/holy_demon_subduing_leggings"
+  }
+}

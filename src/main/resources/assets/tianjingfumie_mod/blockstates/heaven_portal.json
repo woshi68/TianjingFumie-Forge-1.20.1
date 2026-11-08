@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "frame=0": {"model": "tianjingfumie_mod:block/heaven_portal_0"},
+    "frame=1": {"model": "tianjingfumie_mod:block/heaven_portal_1"},
+    "frame=2": {"model": "tianjingfumie_mod:block/heaven_portal_2"},
+    "frame=3": {"model": "tianjingfumie_mod:block/heaven_portal_3"},
+    "frame=4": {"model": "tianjingfumie_mod:block/heaven_portal_4"},
+    "frame=5": {"model": "tianjingfumie_mod:block/heaven_portal_5"},
+    "frame=6": {"model": "tianjingfumie_mod:block/heaven_portal_6"},
+    "frame=7": {"model": "tianjingfumie_mod:block/heaven_portal_7"}
+  }
+}

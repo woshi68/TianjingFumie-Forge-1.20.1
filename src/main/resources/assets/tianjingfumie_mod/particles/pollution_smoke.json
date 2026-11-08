@@ -1,0 +1,8 @@
+{
+  "textures": [
+    "tianjingfumie_mod:pollution_smoke"
+  ],
+  "lifetime": 60,
+  "scale": [0.2, 0.5],
+  "speed": 0.01
+}

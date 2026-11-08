@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:kill_priest",
+  "criteria": {
+    "seal3_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.seal3.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:dragon_egg"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.seal3.title"
+    }
+  },
+  "requirements": [
+    [
+      "seal3_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

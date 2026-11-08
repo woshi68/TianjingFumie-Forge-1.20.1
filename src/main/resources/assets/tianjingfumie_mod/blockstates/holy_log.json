@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "tianjingfumie_mod:block/holy_log"
+    },
+    "axis=z": {
+      "model": "tianjingfumie_mod:block/holy_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "tianjingfumie_mod:block/holy_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

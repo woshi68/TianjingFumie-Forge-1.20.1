@@ -1,0 +1,84 @@
+{
+  "parent": "tianjingfumie_mod:craft_base_armor_set",
+  "criteria": {
+    "s_boot": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_divine_sky_cloud_walking_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "s_chest": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_imperial_golden_chestplate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "s_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_imperial_red_and_gold_helmet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "s_leg": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_demon_subduing_leggings"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "text": ""
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "tianjingfumie_mod:holy_imperial_red_and_gold_helmet",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "adv.tianjingfumie.sublime_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "s_helmet"
+    ],
+    [
+      "s_chest"
+    ],
+    [
+      "s_leg"
+    ],
+    [
+      "s_boot"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "tianjingfumie_mod:primary_holy_chestplate"
+    },
+    "2": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    }
+  },
+  "pattern": [
+    "2 2",
+    "212",
+    "222"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:advanced_holy_chestplate"
+  },
+  "show_notification": true
+}

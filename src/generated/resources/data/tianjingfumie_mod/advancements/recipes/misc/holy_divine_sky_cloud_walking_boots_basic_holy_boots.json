@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_heaven_realm_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:heaven_realm_core"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tianjingfumie_mod:holy_divine_sky_cloud_walking_boots_basic_holy_boots"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_heaven_realm_core",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tianjingfumie_mod:holy_divine_sky_cloud_walking_boots_basic_holy_boots"
+    ]
+  },
+  "sends_telemetry_event": false
+}

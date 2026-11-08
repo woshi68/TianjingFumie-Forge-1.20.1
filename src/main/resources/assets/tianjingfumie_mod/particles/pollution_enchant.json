@@ -1,0 +1,13 @@
+{
+  "type":"multi_sprite",
+  "textures": [
+    "tianjingfumie_mod:pollution_enchant_0",
+    "tianjingfumie_mod:pollution_enchant_1",
+    "tianjingfumie_mod:pollution_enchant_2",
+    "tianjingfumie_mod:pollution_enchant_3"
+  ],
+  "lifetime": 48,
+  "scale": [0.14, 0.32],
+  "speed": 0.022,
+  "frame_rate": 4
+}

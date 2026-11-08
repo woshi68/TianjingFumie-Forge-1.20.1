@@ -1,0 +1,19 @@
+{
+  "evolved_holy_sword_swing": {
+    "sounds": [
+      "tianjingfumie_mod:item/evolved_holy_sword_swing1",
+      "tianjingfumie_mod:item/evolved_holy_sword_swing2"
+    ]
+  },
+  "evolved_holy_sword_hit": {
+    "sounds": [
+      "tianjingfumie_mod:item/evolved_holy_sword_hit"
+    ]
+  },
+
+    "devourer_heartbeat": {
+      "sounds": [
+        "tianjingfumie_mod:devourer_heartbeat"
+      ]
+    }
+}

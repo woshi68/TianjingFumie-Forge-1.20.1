@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compressed_heaven_fragment": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:compressed_heaven_fragment"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tianjingfumie_mod:advanced_holy_leggings"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_compressed_heaven_fragment",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tianjingfumie_mod:advanced_holy_leggings"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "tianjingfumie_mod:item/holy_divine_sky_cloud_walking_boots"
+  }
+}

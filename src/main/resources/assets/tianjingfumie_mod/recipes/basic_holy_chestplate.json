@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    },
+    "B": {
+      "item": "tianjingfumie_mod:gold_plate"
+    },
+    "C": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "pattern": [
+    "C C",
+    "ABA",
+    "ABA"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:basic_holy_chestplate"
+  },
+  "show_notification": true
+}

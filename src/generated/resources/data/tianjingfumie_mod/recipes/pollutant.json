@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "minecraft:nether_wart"
+    },
+    "R": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "S": {
+      "item": "minecraft:soul_sand"
+    },
+    "W": {
+      "item": "minecraft:bone_meal"
+    }
+  },
+  "pattern": [
+    "SR",
+    "WN"
+  ],
+  "result": {
+    "count": 2,
+    "item": "tianjingfumie_mod:pollutant"
+  },
+  "show_notification": true
+}

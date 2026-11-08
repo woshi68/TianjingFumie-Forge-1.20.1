@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    },
+    "B": {
+      "item": "tianjingfumie_mod:advanced_holy_helmet"
+    },
+    "G": {
+      "item": "tianjingfumie_mod:compressed_gold_ingot"
+    }
+  },
+  "pattern": [
+    "GBG",
+    "A A"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:basic_holy_helmet"
+  },
+  "show_notification": true
+}

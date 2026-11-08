@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "tianjingfumie_mod:compressed_gold_ingot"
+    },
+    "G": {
+      "item": "minecraft:golden_apple"
+    },
+    "W": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "pattern": [
+    "WWW",
+    "CGC",
+    "WWW"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:sacred_feast"
+  },
+  "show_notification": true
+}

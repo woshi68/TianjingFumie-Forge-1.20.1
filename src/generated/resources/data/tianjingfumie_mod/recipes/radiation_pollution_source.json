@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "P": {
+      "item": "tianjingfumie_mod:pollutant"
+    },
+    "S": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "pattern": [
+    "GPG",
+    "PSP",
+    "GPG"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:radiation_pollution_source"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,18 @@
+{
+  "render_type": "translucent",
+  "textures": {
+    "portal": "tianjingfumie_mod:block/portal_7"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": {"uv": [0,0,16,16], "texture": "#portal"},
+        "south": {"uv": [0,0,16,16], "texture": "#portal"},
+        "east": {"uv": [0,0,16,16], "texture": "#portal"},
+        "west": {"uv": [0,0,16,16], "texture": "#portal"}
+      }
+    }
+  ]
+}

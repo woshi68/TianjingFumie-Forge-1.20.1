@@ -1,0 +1,84 @@
+{
+  "parent": "tianjingfumie_mod:make_radiation_source",
+  "criteria": {
+    "has_p_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:primary_holy_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_p_chest": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:primary_holy_chestplate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_p_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:primary_holy_helmet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_p_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:primary_holy_leggings"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.primary_armor.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:primary_holy_helmet",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.primary_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_p_helmet"
+    ],
+    [
+      "has_p_chest"
+    ],
+    [
+      "has_p_leggings"
+    ],
+    [
+      "has_p_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

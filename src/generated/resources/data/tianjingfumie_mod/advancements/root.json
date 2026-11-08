@@ -1,0 +1,38 @@
+{
+  "criteria": {
+    "get_pollutant": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:pollutant"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "adv.tianjingfumie.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:pollutant"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_pollutant"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

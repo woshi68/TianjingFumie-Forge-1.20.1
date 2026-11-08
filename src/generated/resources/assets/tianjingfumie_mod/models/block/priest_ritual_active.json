@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "tianjingfumie_mod:block/priest_ritual_bottom",
+    "side": "tianjingfumie_mod:block/priest_ritual_active_side",
+    "top": "tianjingfumie_mod:block/priest_ritual_active_top"
+  }
+}

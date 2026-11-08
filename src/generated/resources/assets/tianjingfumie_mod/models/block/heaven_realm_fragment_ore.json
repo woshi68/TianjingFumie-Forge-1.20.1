@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "tianjingfumie_mod:block/heaven_realm_fragment_ore"
+  }
+}

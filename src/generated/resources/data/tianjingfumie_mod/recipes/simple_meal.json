@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:apple"
+    },
+    "P": {
+      "item": "minecraft:baked_potato"
+    }
+  },
+  "pattern": [
+    "PA",
+    "AP"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:simple_meal"
+  },
+  "show_notification": true
+}

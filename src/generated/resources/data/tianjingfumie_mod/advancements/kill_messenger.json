@@ -1,0 +1,29 @@
+{
+  "parent": "tianjingfumie_mod:seal_3",
+  "criteria": {
+    "kill_messenger_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.kill_messenger.desc"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:corrupt_holy_sapling"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.kill_messenger.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_messenger_trigger"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

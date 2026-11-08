@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "tianjingfumie_mod:block/portal_base_on"
+  },
+  "render_type": "translucent"
+}

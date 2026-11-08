@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "tianjingfumie_mod:block/radiation_source_off"
+    },
+    "active=true": {
+      "model": "tianjingfumie_mod:block/radiation_source_on"
+    }
+  }
+}

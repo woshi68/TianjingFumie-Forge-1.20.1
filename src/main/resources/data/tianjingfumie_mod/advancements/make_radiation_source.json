@@ -1,0 +1,38 @@
+{
+  "parent": "tianjingfumie_mod:craft_pollution_core",
+  "criteria": {
+    "has_radiation": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:radiation_pollution_source"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.make_source.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:radiation_pollution_source"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.make_source.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_radiation"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

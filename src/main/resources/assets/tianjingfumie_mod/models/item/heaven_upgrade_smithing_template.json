@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/netherite_upgrade_smithing_template",
+  "textures": {
+    "layer0": "tianjingfumie_mod:item/heaven_upgrade_smithing_template"
+  }
+}

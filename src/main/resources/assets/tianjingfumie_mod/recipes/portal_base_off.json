@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    },
+    "B": {
+      "item": "tianjingfumie_mod:gold_plate"
+    },
+    "C": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:portal_base_off"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:netherite_sword"
+    },
+    "A": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    },
+    "B": {
+      "item": "tianjingfumie_mod:compressed_gold_ingot"
+    }
+  },
+  "pattern": [
+    "A",
+    "B",
+    "#"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:holy_sword_unevolved"
+  },
+  "show_notification": true
+}

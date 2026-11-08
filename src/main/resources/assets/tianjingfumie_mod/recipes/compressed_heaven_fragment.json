@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    }
+  },
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:compressed_heaven_fragment"
+  },
+  "show_notification": true
+}

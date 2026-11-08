@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:cooked_beef"
+    }
+  },
+  "pattern": [
+    "GIG",
+    "ISI",
+    "GIG"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:ore_scout_steak"
+  },
+  "show_notification": true
+}

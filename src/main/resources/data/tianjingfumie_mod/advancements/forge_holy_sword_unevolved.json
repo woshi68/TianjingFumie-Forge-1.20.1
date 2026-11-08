@@ -1,0 +1,39 @@
+{
+  "parent": "tianjingfumie_mod:build_altar",
+  "criteria": {
+    "has_holy_sword": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "tianjingfumie_mod:holy_sword_unevolved"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "adv.tianjingfumie.forge_sword.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "tianjingfumie_mod:holy_sword_unevolved",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "adv.tianjingfumie.forge_sword.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_holy_sword"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

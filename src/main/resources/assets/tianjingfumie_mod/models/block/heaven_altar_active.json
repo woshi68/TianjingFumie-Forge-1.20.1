@@ -1,0 +1,27 @@
+{
+	"parent": "block/cube",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "tianjingfumie_mod:block/altar_top_active",
+		"1": "tianjingfumie_mod:block/altar_bottom_active",
+		"2": "tianjingfumie_mod:block/altar_south_active",
+		"3": "tianjingfumie_mod:block/altar_east_active",
+		"4": "tianjingfumie_mod:block/altar_west_active",
+		"5": "tianjingfumie_mod:block/altar_north_active",
+		"particle": "tianjingfumie_mod:block/altar_top_active"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#5"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#3"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#4"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#1"}
+			}
+		}
+	]
+}

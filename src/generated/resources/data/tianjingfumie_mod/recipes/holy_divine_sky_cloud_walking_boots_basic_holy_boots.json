@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "tianjingfumie_mod:heaven_realm_core"
+  },
+  "base": {
+    "item": "tianjingfumie_mod:basic_holy_boots"
+  },
+  "result": {
+    "item": "tianjingfumie_mod:holy_divine_sky_cloud_walking_boots"
+  },
+  "template": {
+    "item": "tianjingfumie_mod:heaven_upgrade_smithing_template"
+  }
+}

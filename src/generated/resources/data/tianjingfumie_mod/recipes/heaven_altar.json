@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:gold_block"
+    },
+    "B": {
+      "item": "minecraft:diamond_block"
+    },
+    "C": {
+      "item": "tianjingfumie_mod:heaven_realm_core"
+    },
+    "D": {
+      "item": "minecraft:emerald_block"
+    },
+    "E": {
+      "item": "minecraft:redstone_block"
+    }
+  },
+  "pattern": [
+    "EAB",
+    "DCD",
+    "BAE"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:heaven_altar"
+  },
+  "show_notification": true
+}

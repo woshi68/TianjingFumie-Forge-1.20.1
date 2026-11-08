@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "tianjingfumie_mod:heaven_realm_core_fragment"
+    }
+  },
+  "pattern": [
+    "HH",
+    "HH"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:heaven_realm_core"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "tianjingfumie_mod:block/corrupt_holy_planks"
+  }
+}

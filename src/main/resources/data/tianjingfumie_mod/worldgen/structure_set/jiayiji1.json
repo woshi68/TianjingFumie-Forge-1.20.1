@@ -1,0 +1,8 @@
+{
+  "structures": [
+    {"structure": "tianjingfumie_mod:jiayiji1", "weight": 1},
+    {"structure": "tianjingfumie_mod:jiayiji2", "weight": 1},
+    {"structure": "tianjingfumie_mod:jiayiji3", "weight": 1}
+  ],
+  "placement": {"salt": 564604123, "spacing": 64, "separation": 24, "type": "minecraft:random_spread"}
+}

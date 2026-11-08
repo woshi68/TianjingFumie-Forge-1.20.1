@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "tianjingfumie_mod:primary_holy_helmet"
+    },
+    "2": {
+      "item": "tianjingfumie_mod:compressed_heaven_fragment"
+    }
+  },
+  "pattern": [
+    "212",
+    "2 2"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:advanced_holy_helmet"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:golden_apple"
+    },
+    "P": {
+      "item": "minecraft:potato"
+    }
+  },
+  "pattern": [
+    "PG",
+    "GP"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:simple_meal"
+  },
+  "show_notification": true
+}

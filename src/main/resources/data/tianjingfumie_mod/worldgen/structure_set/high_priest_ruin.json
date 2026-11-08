@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tianjingfumie_mod:high_priest_ruin",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 189476231,
+    "spacing": 24,
+    "separation": 8,
+    "type": "minecraft:random_spread"
+  }
+}

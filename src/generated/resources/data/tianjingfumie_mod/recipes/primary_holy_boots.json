@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "1": {
+      "item": "tianjingfumie_mod:heaven_realm_fragment"
+    }
+  },
+  "pattern": [
+    "1 1",
+    "1 1"
+  ],
+  "result": {
+    "item": "tianjingfumie_mod:primary_holy_boots"
+  },
+  "show_notification": true
+}
